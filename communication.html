@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Επικοινωνία</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Επικοινωνία</h1>
+  </header>
+
+  <div class="container">
+    <nav>
+      <ul>
+        <li><a href="index.html">Αρχική Σελίδα</a></li>
+        <li><a href="announcement.html">Ανακοινώσεις</a></li>
+        <li><a href="communication.html">Επικοινωνία</a></li>
+        <li><a href="documents.html">Έγγραφα Μαθήματος</a></li>
+        <li><a href="homework.html">Εργασίες</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
+      <p>
+        Η συγκεκριμένη ιστοσελίδα θα περιέχει δύο δυνατότητες για την αποστολή e-mail στον καθηγητή: <br>
+        · Μέσω web φόρμας <br>
+        · Με χρήση e-mail διεύθυνσης
+      </p>
+
+      <h2>Αποστολή e-mail μέσω web φόρμας</h2>
+      <p>
+        <form action="mailto:tutor@csd.auth.test.gr" method="post" enctype="text/plain">
+          <label for="email">Αποστολέας:</label><br>
+          <input type="email" id="email" name="email" placeholder="Η διεύθυνσή σας" required><br><br>
+
+          <label for="subject">Θέμα:</label><br>
+          <input type="text" id="subject" name="subject" placeholder="Το θέμα του e-mail" required><br><br>
+
+          <label for="message">Κείμενο:</label><br>
+          <textarea id="message" name="message" placeholder="Το μήνυμά σας" rows="5" required></textarea><br><br>
+
+          <input type="submit" value="Αποστολή">
+        </form>
+      </p>
+
+      <h2>Αποστολή e-mail με χρήση e-mail διεύθυνσης</h2>
+      <p>
+        Εναλλακτικά μπορείτε να αποστείλετε e-mail στην παρακάτω διεύθυνση ηλεκτρονικού ταχυδρομείου: <br>
+        <a href="mailto:tutor@csd.auth.test.gr">tutor@csd.auth.test.gr</a>
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© Markos Nakos AEM: 4250</p>
+  </footer>
+</body>
+</html>

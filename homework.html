@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Εργασίες</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Εργασίες</h1>
+  </header>
+
+  <div class="container">
+    <nav>
+      <ul>
+        <li><a href="index.html">Αρχική Σελίδα</a></li>
+        <li><a href="announcement.html">Ανακοινώσεις</a></li>
+        <li><a href="communication.html">Επικοινωνία</a></li>
+        <li><a href="documents.html">Έγγραφα Μαθήματος</a></li>
+        <li><a href="homework.html">Εργασίες</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
+      <!-- Εργασία 1 -->
+      <h2>Εργασία 1</h2>
+      <p><strong>Στόχοι:</strong> Οι στόχοι της εργασίας είναι:</p>
+      <ol>
+        <li>Στόχος 1</li>
+        <li>Στόχος 2</li>
+        <li>Στόχος 3</li>
+      </ol>
+      <p><strong>Εκφώνηση:</strong> Κατεβάστε την εκφώνηση της εργασίας από <a href="files/ergasia1.doc" download>εδώ</a></p>
+      <p><strong>Παραδοτέα:</strong></p>
+      <ol>
+        <li>Γραπτή αναφορά σε Word</li>
+        <li>Παρουσίαση σε PowerPoint</li>
+      </ol>
+      <p><strong><span style="color: red;"> Ημερομηνία παράδοσης:</span></strong> 12/5/2009</p>
+
+      <!-- Εργασία 2 -->
+      <h2>Εργασία 2</h2>
+      <p><strong>Στόχοι:</strong> Οι στόχοι της εργασίας είναι:</p>
+      <ol>
+        <li>Στόχος 1</li>
+        <li>Στόχος 2</li>
+        <li>Στόχος 3</li>
+      </ol>
+      <p><strong>Εκφώνηση:</strong> Κατεβάστε την εκφώνηση της εργασίας από <a href="files/ergasia2.doc" download>εδώ</a></p>
+      <p><strong>Παραδοτέα:</strong></p>
+      <ol>
+        <li>Γραπτή αναφορά σε Word</li>
+        <li>Παρουσίαση σε PowerPoint</li>
+      </ol>
+      <p><strong><span style="color: red;">Ημερομηνία παράδοσης:</span></strong> 15/5/2009</p>
+    </div>
+  </div>
+
+  <!-- Κουμπί Scroll προς τα πάνω -->
+  <button id="scrollTopButton" onclick="scrollToTop()">Πάνω</button>
+
+  <footer>
+    <p>© Markos Nakos AEM: 4250</p>
+  </footer>
+
+  <script>
+    // Λειτουργία για το κουμπί scroll στο πάνω μέρος
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

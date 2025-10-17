@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ανακοινώσεις</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Ανακοινώσεις</h1>
+  </header>
+
+  <div class="container">
+    <nav>
+      <ul>
+        <li><a href="index.html">Αρχική Σελίδα</a></li>
+        <li><a href="announcement.html">Ανακοινώσεις</a></li>
+        <li><a href="communication.html">Επικοινωνία</a></li>
+        <li><a href="documents.html">Έγγραφα Μαθήματος</a></li>
+        <li><a href="homework.html">Εργασίες</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
+      <h2>Ανακοίνωση 1</h2>
+      <p>
+        <strong>Ημερομηνία:</strong> 12/12/2008 <br>
+        <strong>Θέμα:</strong> Έναρξη μαθημάτων <br>
+        Τα μαθήματα αρχίζουν την Δευτέρα 17/12/2008.
+      </p>
+
+      <h2>Ανακοίνωση 2</h2>
+      <p>
+        <strong>Ημερομηνία:</strong> 15/12/2008 <br>
+        <strong>Θέμα:</strong> Ανάρτηση εργασίας <br>
+        Η 1η εργασία έχει ανακοινωθεί στην ιστοσελίδα <a href="homework.html">«Εργασίες»</a>.
+      </p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© Markos Nakos AEM: 4250</p>
+  </footer>
+
+  <!-- Κουμπί Scroll προς τα πάνω -->
+  <button id="scrollTopButton" onclick="scrollToTop()">Πάνω</button>
+
+  <script>
+    // Συνάρτηση για scroll προς τα πάνω
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
